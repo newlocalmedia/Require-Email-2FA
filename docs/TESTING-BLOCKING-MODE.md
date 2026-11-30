@@ -32,7 +32,7 @@ gate.
 Open the blueprint (installs Two Factor, this plugin, turns blocking mode on, and
 creates an unconfigured `alice`):
 
-https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/blocking-mode-blueprint.json
+https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Require-Email-2FA/main/playground/blocking-mode-blueprint.json
 
 1. You land logged in as **admin**. The admin account also has no factor yet, so with
    blocking mode on you are redirected to **Profile** with the "Two-factor
