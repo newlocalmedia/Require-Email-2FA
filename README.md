@@ -1,8 +1,8 @@
 # Require Email 2FA
 
-[![CI](https://github.com/dknauss/Require-Email-2FA/actions/workflows/ci.yml/badge.svg)](https://github.com/dknauss/Require-Email-2FA/actions/workflows/ci.yml)
-[![Coverage floor: 90%](https://img.shields.io/badge/coverage%20floor-%E2%89%A590%25-brightgreen.svg)](https://github.com/dknauss/Require-Email-2FA/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/dknauss/Require-Email-2FA?sort=semver&label=release)](https://github.com/dknauss/Require-Email-2FA/releases/latest)
+[![CI](https://github.com/newlocalmedia/Require-Email-2FA/actions/workflows/ci.yml/badge.svg)](https://github.com/newlocalmedia/Require-Email-2FA/actions/workflows/ci.yml)
+[![Coverage floor: 90%](https://img.shields.io/badge/coverage%20floor-%E2%89%A590%25-brightgreen.svg)](https://github.com/newlocalmedia/Require-Email-2FA/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/dknauss/Require-Email-2FA?sort=semver&label=release)](https://github.com/newlocalmedia/Require-Email-2FA/releases/latest)
 [![Docs](https://img.shields.io/badge/docs-deployment%20%26%20supply%20chain-3858e9.svg)](docs/DEPLOYMENT.md)
 
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
@@ -10,7 +10,7 @@
 [![Tested up to WordPress 7.0](https://img.shields.io/badge/tested%20up%20to-WordPress%207.0-21759b?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
 [![Requires PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/supported-versions.php)
 [![Requires Plugin: Two Factor](https://img.shields.io/badge/requires-Two%20Factor-3858e9.svg)](https://wordpress.org/plugins/two-factor/)
-[![Try in WordPress Playground](https://img.shields.io/badge/try-WordPress%20Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json)
+[![Try in WordPress Playground](https://img.shields.io/badge/try-WordPress%20Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Require-Email-2FA/main/playground/demo-blueprint.json)
 
 This is a Multisite compatible, single-purpose, WordPress utility plugin with no admin user interface. It's intended to help site owners and maintainers rapidly roll out and enforce a mandatory two-factor authentication policy on WordPress sites or networks that may have many users — in the simplest and least disruptive way.
 
@@ -29,7 +29,7 @@ Require Email 2FA's dependency on Two Factor is *soft*: the Require Email 2FA pl
 > [!TIP]
 > **▶ [Try it live in WordPress Playground][playground]** — boots a disposable WordPress with this plugin already active and Two Factor *not yet installed*, so you land on the Plugins screen and see the guided **"Install & activate Two Factor"** notice. A handful of sample users (across roles) are created so you can browse profiles. No local install needed; nothing is saved.
 
-[playground]: https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json
+[playground]: https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Require-Email-2FA/main/playground/demo-blueprint.json
 
 ---
 
@@ -232,7 +232,7 @@ a factor before they can use the site.
 > same first-run flow as a non-admin. Nothing is saved; blocking mode stays **off** in a
 > normal install — the demo enables it only to showcase the feature.
 
-[blocking-playground]: https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/blocking-mode-blueprint.json
+[blocking-playground]: https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Require-Email-2FA/main/playground/blocking-mode-blueprint.json
 
 Default is **off**. Enable it in `wp-config.php`:
 
@@ -659,7 +659,7 @@ the plugin as a control.
   allowlisted or not. This is a defense-in-depth gap, not a new hole — Application
   Passwords are a core feature that behaves this way with or without this plugin.
   Closing it (making the allowlist cover REST too) is on the roadmap:
-  [#41](https://github.com/dknauss/Require-Email-2FA/issues/41).
+  [#41](https://github.com/newlocalmedia/Require-Email-2FA/issues/41).
 - **Excluding a role opts those accounts out of the API-login gate as well.** An
   excluded account with no other factor isn't "using 2FA," so Two Factor never
   gates *any* of its logins — XML-RPC included. Exclusion is broader than "don't
@@ -717,7 +717,7 @@ the plugin as a control.
   authenticate via core's `determine_current_user` path), so the allowlist does
   not restrict them — scope REST access via roles/capabilities instead. See the
   **Security model** section above. Extending the allowlist to cover REST is on the
-  roadmap: [#41](https://github.com/dknauss/Require-Email-2FA/issues/41).
+  roadmap: [#41](https://github.com/newlocalmedia/Require-Email-2FA/issues/41).
 - **Email can be weaker than TOTP/WebAuthn.** This plugin uses Email as a universal
   no-setup floor while preserving stronger factors users have already configured.
 

@@ -309,7 +309,7 @@ If you fork the plugin to serve
 your own sites, point the `Update URI` header at your own repository and re-apply
 the repository protections. Full guide — GitHub settings, artifact verification,
 safe forking, incident response — in `docs/SUPPLY-CHAIN-SECURITY.md`:
-https://github.com/dknauss/Require-Email-2FA/blob/main/docs/SUPPLY-CHAIN-SECURITY.md
+https://github.com/newlocalmedia/Require-Email-2FA/blob/main/docs/SUPPLY-CHAIN-SECURITY.md
 
 = Does this remove a user's authenticator app or hardware key? =
 
@@ -351,7 +351,7 @@ opts those accounts out of this plugin's XML-RPC policy as well.
 * Raised the minimum WordPress version to 7.0, matching Two Factor 0.17.0's own
   requirement. On older WordPress the one-click installer cannot install Two Factor
   and nothing is enforced.
-* Self-updates come from `dknauss/Require-Email-2FA`.
+* Self-updates come from `newlocalmedia/Require-Email-2FA`.
 
 = 1.13.2 =
 * Fixed: the first-run enforcement-scope prompt offered the `edit_posts` option under the

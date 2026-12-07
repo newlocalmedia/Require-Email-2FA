@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name:      Require Email 2FA
- * Plugin URI:       https://github.com/dknauss/Require-Email-2FA
- * Update URI:       https://github.com/dknauss/Require-Email-2FA
+ * Plugin URI:       https://github.com/newlocalmedia/Require-Email-2FA
+ * Update URI:       https://github.com/newlocalmedia/Require-Email-2FA
  * Description:      Requires the Two Factor plugin and makes emailed 2FA a required login factor for all users (optionally scoped to a capability, e.g. administrators).
  * Author:           Pixel
  * Author URI:       https://wearepixel.ca
