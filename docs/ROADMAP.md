@@ -14,6 +14,11 @@ without expanding the runtime policy surface.
 
 ## Backlog
 
+- **PHP 8.1 floor (planned, no release assigned).** Raise the minimum from PHP 7.4
+  to 8.1 in a future minor release, with an upgrade notice, never in a patch
+  release. PHP 7.4 stays supported until then, for backward compatibility. Update
+  the plugin header, `readme.txt`, `composer.json` (then `composer update --lock`),
+  the README, the PHPCompatibility `testVersion`, and the CI matrix together.
 - Keep dependency maintenance boring and regular. Prefer semver-safe updates first
   (for example PHPStan patch releases), and evaluate major PHPUnit/PHPCS upgrades
   separately so the PHP 7.4 runtime-compatibility policy remains clear.
